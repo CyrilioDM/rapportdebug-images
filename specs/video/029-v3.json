@@ -1,0 +1,56 @@
+{
+ "num": "029",
+ "engine": "v3",
+ "next": "Rapport suivant : mercredi",
+ "beats": [
+  {
+   "say": "Pourquoi on *panique* à un pour cent, jamais à vingt ?",
+   "label": "QUESTION",
+   "emoji": "🪫"
+  },
+  {
+   "say": "À vingt pour cent, l'humain est calme. Il regarde des vidéos.",
+   "label": "OBSERVATION",
+   "emoji": "😌"
+  },
+  {
+   "say": "À dix pour cent, il baisse la luminosité.",
+   "emoji": "📉"
+  },
+  {
+   "say": "À un pour cent, il court dans toute la maison.",
+   "emoji": "🏃"
+  },
+  {
+   "say": "Il trouve trois câbles. Aucun ne rentre.",
+   "label": "INVENTAIRE",
+   "emoji": "🔌"
+  },
+  {
+   "say": "Chargeurs achetés : douze. Chargeurs retrouvés : zéro.",
+   "label": "MESURE",
+   "emoji": "🔍"
+  },
+  {
+   "say": "Puis le téléphone tient encore quarante minutes.",
+   "emoji": "🤷"
+  },
+  {
+   "say": "Mon hypothèse : l'humain ne recharge pas. Il attend une *urgence*.",
+   "label": "HYPOTHÈSE",
+   "emoji": "🧪"
+  },
+  {
+   "say": "Bug confirmé.",
+   "kind": "stamp",
+   "label": "STATUT",
+   "emoji": "🚨"
+  },
+  {
+   "say": "Et vous, vous attendez le *dernier* pour cent ?",
+   "kind": "cta",
+   "label": "ACTION REQUISE",
+   "emoji": "👉"
+  }
+ ]
+}
