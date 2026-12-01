@@ -1,0 +1,16 @@
+{
+ "num": "030",
+ "engine": "v3",
+ "next": "Rapport suivant : vendredi",
+ "beats": [
+  {"say": "Bug ou pas bug ? La première souris était en *bois*.", "label": "QUIZ", "emoji": "🐞"},
+  {"say": "Pas de plastique. Pas de lumière. Pas de câble USB.", "label": "AFFIRMATION", "emoji": "🖱️"},
+  {"say": "Réponse dans 3, 2, 1…", "label": "SUSPENSE", "emoji": "⏳", "fx": "spin"},
+  {"say": "VRAI !", "kind": "stamp", "label": "STATUT", "emoji": "🚨"},
+  {"say": "Californie, 1964. Un labo la taille dans du *séquoia*.", "label": "EXPLICATION", "emoji": "🌲"},
+  {"say": "Un seul bouton. Des roulettes à la place de la boule.", "emoji": "🔘"},
+  {"say": "Mon analyse : sans clic droit, personne ne se perdait dans un *menu*.", "label": "HYPOTHÈSE", "emoji": "🧪"},
+  {"say": "Source : Computer History Museum.", "label": "SOURCE", "emoji": "📚"},
+  {"say": "Vous auriez dit vrai ? Envoyez ça à l'informaticien du bureau.", "kind": "cta", "label": "ACTION REQUISE", "emoji": "👉"}
+ ]
+}
