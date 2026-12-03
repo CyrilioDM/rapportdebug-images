@@ -1,0 +1,58 @@
+{
+ "num": "031",
+ "engine": "v3",
+ "next": "Rapport suivant : dimanche",
+ "beats": [
+  {
+   "say": "Pourquoi un « petit rappel » n'est jamais *petit* ?",
+   "label": "QUESTION",
+   "emoji": "📧"
+  },
+  {
+   "say": "Lundi, l'humain envoie un mail. Très poli.",
+   "label": "OBSERVATION",
+   "emoji": "✉️"
+  },
+  {
+   "say": "Mercredi : « Je me permets de revenir vers vous. »",
+   "emoji": "🔁"
+  },
+  {
+   "say": "Vendredi : « Petit rappel. »",
+   "emoji": "⏰",
+   "fx": "spin"
+  },
+  {
+   "say": "Lundi suivant : « Petit rappel bis. » Le chef est en *copie*.",
+   "label": "ESCALADE",
+   "emoji": "👀"
+  },
+  {
+   "say": "Politesse : en baisse. Points d'exclamation : en hausse.",
+   "label": "MESURE",
+   "emoji": "📈"
+  },
+  {
+   "say": "Mon hypothèse : le petit rappel est une unité de mesure de l'*agacement*.",
+   "label": "HYPOTHÈSE",
+   "emoji": "🧪"
+  },
+  {
+   "say": "Trois petits rappels égalent une réunion.",
+   "emoji": "📅",
+   "fx": "point"
+  },
+  {
+   "say": "Bug confirmé.",
+   "kind": "stamp",
+   "label": "STATUT",
+   "emoji": "🚨"
+  },
+  {
+   "say": "Vous êtes celui qui envoie le rappel, ou celui qui le reçoit ?",
+   "kind": "cta",
+   "label": "ACTION REQUISE",
+   "emoji": "👉"
+  }
+ ]
+}
