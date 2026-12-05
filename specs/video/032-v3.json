@@ -1,0 +1,54 @@
+{
+ "num": "032",
+ "engine": "v3",
+ "next": "Rapport suivant : lundi",
+ "beats": [
+  {
+   "say": "Peut-on envoyer un chat par colis sans le faire exprès ?",
+   "label": "RAPPORT DE LA SEMAINE",
+   "emoji": "📦"
+  },
+  {
+   "say": "Aux États-Unis, un chat a voyagé 900 kilomètres dans un *carton*.",
+   "label": "INFO 1",
+   "emoji": "🐈"
+  },
+  {
+   "say": "Retrouvé le lendemain dans un aéroport. Il va très bien.",
+   "label": "ANALYSE",
+   "emoji": "✈️"
+  },
+  {
+   "say": "À Caracas, près de quatorze mille musiciens ont joué en *fanfare*.",
+   "label": "INFO 2",
+   "emoji": "🎺"
+  },
+  {
+   "say": "Record du monde validé. Les voisins n'ont pas été consultés.",
+   "label": "ANALYSE",
+   "emoji": "🥁"
+  },
+  {
+   "say": "En Normandie, un crocodile signalé dans une rivière. Alerte à l'école.",
+   "label": "INFO 3",
+   "emoji": "🐊"
+  },
+  {
+   "say": "C'était une tête en *résine*. Crocodile non reproductible.",
+   "label": "ANALYSE",
+   "emoji": "🧸"
+  },
+  {
+   "say": "Bug confirmé.",
+   "kind": "stamp",
+   "label": "STATUT",
+   "emoji": "🚨"
+  },
+  {
+   "say": "Le chat, la fanfare ou le crocodile ?",
+   "kind": "cta",
+   "label": "ACTION REQUISE",
+   "emoji": "👉"
+  }
+ ]
+}
