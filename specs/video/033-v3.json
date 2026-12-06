@@ -1,0 +1,58 @@
+{
+ "num": "033",
+ "engine": "v3",
+ "next": "Rapport suivant : mercredi",
+ "beats": [
+  {
+   "say": "Pourquoi l'imprimante tombe en panne quand on est *pressé* ?",
+   "label": "QUESTION",
+   "emoji": "🖨️"
+  },
+  {
+   "say": "Réunion dans deux minutes. Un seul document.",
+   "label": "OBSERVATION",
+   "emoji": "🏃"
+  },
+  {
+   "say": "Message : « Bac deux vide. » Le bac deux est *plein*.",
+   "label": "ERREUR",
+   "emoji": "📄",
+   "fx": "blink"
+  },
+  {
+   "say": "Puis : « Bourrage papier. » Aucun papier en vue.",
+   "emoji": "🔍"
+  },
+  {
+   "say": "Trois collègues arrivent. Ils appuient sur le même bouton.",
+   "label": "PROTOCOLE",
+   "emoji": "👆"
+  },
+  {
+   "say": "On la rallume. Elle imprime le document d'hier. Quarante fois.",
+   "emoji": "🔌"
+  },
+  {
+   "say": "Pannes quand personne n'est pressé : zéro.",
+   "label": "MESURE",
+   "emoji": "📊"
+  },
+  {
+   "say": "Mon hypothèse : l'imprimante détecte le *stress*.",
+   "label": "HYPOTHÈSE",
+   "emoji": "🧪"
+  },
+  {
+   "say": "Bug confirmé.",
+   "kind": "stamp",
+   "label": "STATUT",
+   "emoji": "🚨"
+  },
+  {
+   "say": "Dans votre bureau, quelqu'un sait la réparer ?",
+   "kind": "cta",
+   "label": "ACTION REQUISE",
+   "emoji": "👉"
+  }
+ ]
+}
