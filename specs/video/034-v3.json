@@ -1,0 +1,16 @@
+{
+ "num": "034",
+ "engine": "v3",
+ "next": "Rapport suivant : vendredi",
+ "beats": [
+  {"say": "Bug ou pas bug ? Le premier appareil photo numérique pesait 3,6 *kilos*.", "label": "QUIZ", "emoji": "🐞"},
+  {"say": "La taille d'un grille-pain. Pour une seule photo.", "label": "AFFIRMATION", "emoji": "📷"},
+  {"say": "Réponse dans 3, 2, 1…", "label": "SUSPENSE", "emoji": "⏳", "fx": "spin"},
+  {"say": "VRAI !", "kind": "stamp", "label": "STATUT", "emoji": "🚨"},
+  {"say": "Kodak, 1975. Une image en noir et blanc de 100 pixels sur 100.", "label": "EXPLICATION", "emoji": "🎞️"},
+  {"say": "Et 23 secondes pour l'enregistrer sur une *cassette*.", "emoji": "📼"},
+  {"say": "Mon analyse : personne ne prenait 40 fois le même *selfie*.", "label": "HYPOTHÈSE", "emoji": "🧪"},
+  {"say": "Source : IEEE Spectrum.", "label": "SOURCE", "emoji": "📚"},
+  {"say": "Vous auriez dit vrai ? Envoyez ça à celui qui a des milliers de photos de son chat.", "kind": "cta", "label": "ACTION REQUISE", "emoji": "👉"}
+ ]
+}
