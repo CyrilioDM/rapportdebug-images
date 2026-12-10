@@ -1,0 +1,58 @@
+{
+ "num": "035",
+ "engine": "v3",
+ "next": "Rapport suivant : dimanche",
+ "beats": [
+  {
+   "say": "Pourquoi écrire « Je ne lis pas mes mails »… puis les *lire* ?",
+   "label": "QUESTION",
+   "emoji": "📭"
+  },
+  {
+   "say": "Jour un. Message d'absence : « Aucun accès. »",
+   "label": "OBSERVATION",
+   "emoji": "✈️"
+  },
+  {
+   "say": "Jour deux. Une réponse arrive. Envoyée depuis la *plage*.",
+   "label": "ESCALADE",
+   "emoji": "🏖️"
+  },
+  {
+   "say": "Jour trois : « Petit point rapide ? » Depuis un transat.",
+   "emoji": "💻"
+  },
+  {
+   "say": "Temps de déconnexion réel : quatre heures.",
+   "label": "MESURE",
+   "emoji": "⏱️",
+   "fx": "spin"
+  },
+  {
+   "say": "Les collègues, eux, n'osent plus écrire. Par politesse.",
+   "emoji": "🤫"
+  },
+  {
+   "say": "Mon hypothèse : ce message n'est pas pour les autres. Il est pour *soi*.",
+   "label": "HYPOTHÈSE",
+   "emoji": "🧪"
+  },
+  {
+   "say": "Une promesse. Rarement tenue.",
+   "emoji": "🤞",
+   "fx": "point"
+  },
+  {
+   "say": "Bug confirmé.",
+   "kind": "stamp",
+   "label": "STATUT",
+   "emoji": "🚨"
+  },
+  {
+   "say": "Et vous, vous lisez vos mails en vacances ?",
+   "kind": "cta",
+   "label": "ACTION REQUISE",
+   "emoji": "👉"
+  }
+ ]
+}
