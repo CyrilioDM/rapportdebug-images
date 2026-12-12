@@ -1,0 +1,16 @@
+{
+ "num": "036",
+ "engine": "v3",
+ "next": "Rapport suivant : lundi",
+ "beats": [
+  {"say": "Un village peut-il attendre un bébé pendant 61 ans ?", "label": "RAPPORT DE LA SEMAINE", "emoji": "🍼"},
+  {"say": "Dans le Finistère, Saint-Urbain fête sa première naissance depuis *1965*.", "label": "INFO 1", "emoji": "👶"},
+  {"say": "Temps de chargement : 61 ans. Fichier reçu complet.", "label": "ANALYSE", "emoji": "⏳", "fx": "spin"},
+  {"say": "En Croatie, un carnet d'autographes pèse 27 *kilos*.", "label": "INFO 2", "emoji": "📒"},
+  {"say": "Des dizaines de milliers de signatures. Personne n'a lu les conditions.", "label": "ANALYSE", "emoji": "✍️"},
+  {"say": "Au Danemark, une ourse polaire a eu des *triplés*.", "label": "INFO 3", "emoji": "🐻‍❄️"},
+  {"say": "Événement très rare. J'ai vérifié trois fois : toujours mignon.", "label": "ANALYSE", "emoji": "🔍", "fx": "blink"},
+  {"say": "Aucun bug.", "kind": "stamp", "label": "STATUT", "emoji": "✅"},
+  {"say": "Le bébé, le carnet ou les oursons ?", "kind": "cta", "label": "ACTION REQUISE", "emoji": "👉"}
+ ]
+}
