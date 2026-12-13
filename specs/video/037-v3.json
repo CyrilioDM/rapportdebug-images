@@ -1,0 +1,57 @@
+{
+ "num": "037",
+ "engine": "v3",
+ "next": "Rapport suivant : mercredi",
+ "beats": [
+  {
+   "say": "Pourquoi envoyer un SMS pour annoncer un *mail* ?",
+   "label": "QUESTION",
+   "emoji": "📧"
+  },
+  {
+   "say": "Neuf heures. Un mail part. Tout va bien.",
+   "label": "OBSERVATION",
+   "emoji": "📤"
+  },
+  {
+   "say": "Neuf heures deux. SMS : « Je t'ai envoyé un mail. »",
+   "label": "ESCALADE",
+   "emoji": "📱"
+  },
+  {
+   "say": "Neuf heures cinq. Appel : « Tu as eu mon SMS ? »",
+   "emoji": "☎️",
+   "fx": "blink"
+  },
+  {
+   "say": "Dix heures. On passe au bureau. Pour parler du *mail*.",
+   "emoji": "🚶"
+  },
+  {
+   "say": "Canaux utilisés pour un seul message : quatre.",
+   "label": "MESURE",
+   "emoji": "📊"
+  },
+  {
+   "say": "Le mail, lui, n'est toujours pas ouvert.",
+   "emoji": "📭"
+  },
+  {
+   "say": "Mon hypothèse : le mail est un *prétexte* pour appeler.",
+   "label": "HYPOTHÈSE",
+   "emoji": "🧪"
+  },
+  {
+   "say": "Bug confirmé.",
+   "kind": "stamp",
+   "label": "STATUT",
+   "emoji": "🚨"
+  },
+  {
+   "say": "Et vous, vous prévenez qu'un mail arrive ?",
+   "kind": "cta",
+   "label": "ACTION REQUISE",
+   "emoji": "👉"
+  }
+ ]
+}
