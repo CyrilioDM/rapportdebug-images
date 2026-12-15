@@ -1,0 +1,17 @@
+{
+ "num": "038",
+ "engine": "v3",
+ "next": "Rapport suivant : vendredi",
+ "beats": [
+  {"say": "Bug ou pas bug ? Le premier disque dur pesait plus d'une *tonne*.", "label": "QUIZ", "emoji": "🐞"},
+  {"say": "Le poids d'une petite voiture. Pour ranger des fichiers.", "label": "AFFIRMATION", "emoji": "🚗"},
+  {"say": "Réponse dans 3, 2, 1…", "label": "SUSPENSE", "emoji": "⏳", "fx": "spin"},
+  {"say": "VRAI !", "kind": "stamp", "label": "STATUT", "emoji": "🚨"},
+  {"say": "IBM, 1956. 50 disques de 61 centimètres, empilés.", "label": "EXPLICATION", "emoji": "💿"},
+  {"say": "Capacité totale : 3,75 *mégaoctets*.", "emoji": "📦"},
+  {"say": "À peu près une seule photo de téléphone.", "emoji": "📱"},
+  {"say": "Mon hypothèse : libérer de l'espace demandait un *déménageur*.", "label": "HYPOTHÈSE", "emoji": "🚚"},
+  {"say": "Source : Computer History Museum.", "label": "SOURCE", "emoji": "📚"},
+  {"say": "Vous auriez dit vrai ou faux ?", "kind": "cta", "label": "ACTION REQUISE", "emoji": "👉"}
+ ]
+}
