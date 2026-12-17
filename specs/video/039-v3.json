@@ -1,0 +1,61 @@
+{
+ "num": "039",
+ "engine": "v3",
+ "next": "Rapport suivant : dimanche",
+ "beats": [
+  {
+   "say": "Pourquoi *2* minutes d'attente en visio durent 10 ?",
+   "label": "QUESTION",
+   "emoji": "💻"
+  },
+  {
+   "say": "Dix heures pile. Réunion en visio.",
+   "label": "OBSERVATION",
+   "emoji": "📹"
+  },
+  {
+   "say": "« On attend encore deux minutes. »",
+   "label": "ESCALADE",
+   "emoji": "⏳"
+  },
+  {
+   "say": "Dix heures quatre : « On laisse le temps aux autres d'arriver. »",
+   "emoji": "🚪"
+  },
+  {
+   "say": "Dix heures neuf : « Bon… on va commencer. »",
+   "emoji": "🎬"
+  },
+  {
+   "say": "Dix heures dix : « Il nous reste cinq minutes. »",
+   "emoji": "⏰",
+   "fx": "spin"
+  },
+  {
+   "say": "Minutes annoncées : deux. Minutes écoulées : dix.",
+   "label": "MESURE",
+   "emoji": "📏"
+  },
+  {
+   "say": "Temps de réunion réel : *une* minute.",
+   "emoji": "📊"
+  },
+  {
+   "say": "Mon hypothèse : la visio a son propre *fuseau* horaire.",
+   "label": "HYPOTHÈSE",
+   "emoji": "🧪"
+  },
+  {
+   "say": "Bug confirmé.",
+   "kind": "stamp",
+   "label": "STATUT",
+   "emoji": "🚨"
+  },
+  {
+   "say": "Et vous, vous attendez les retardataires ?",
+   "kind": "cta",
+   "label": "ACTION REQUISE",
+   "emoji": "👉"
+  }
+ ]
+}
