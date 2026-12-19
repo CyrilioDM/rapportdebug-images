@@ -1,0 +1,16 @@
+{
+ "num": "040",
+ "engine": "v3",
+ "next": "Rapport suivant : lundi",
+ "beats": [
+  {"say": "4 paires de jumeaux en 5 ans, c'est possible ?", "label": "RAPPORT DE LA SEMAINE", "emoji": "👯"},
+  {"say": "En Mayenne, un couple a eu *8* enfants en 5 ans.", "label": "INFO 1", "emoji": "👶"},
+  {"say": "Une chance sur 20 millions. Chaque mise à jour arrive en double.", "label": "ANALYSE", "emoji": "🎲"},
+  {"say": "Un scorpion fossile d'un *mètre* dormait dans un musée anglais.", "label": "INFO 2", "emoji": "🦂"},
+  {"say": "Pendant 150 ans, on l'avait rangé avec les crustacés. Erreur d'étiquette.", "label": "ANALYSE", "emoji": "🏷️"},
+  {"say": "En Norvège, le mot de l'année est « *Ro* ! ».", "label": "INFO 3", "emoji": "🚣"},
+  {"say": "Ça veut dire « rame ». Et aussi « calme ». Les supporters ont choisi.", "label": "ANALYSE", "emoji": "📣", "fx": "blink"},
+  {"say": "Bug non reproductible.", "kind": "stamp", "label": "STATUT", "emoji": "✅"},
+  {"say": "Les jumeaux, le scorpion ou « Ro ! » ?", "kind": "cta", "label": "ACTION REQUISE", "emoji": "👉"}
+ ]
+}
